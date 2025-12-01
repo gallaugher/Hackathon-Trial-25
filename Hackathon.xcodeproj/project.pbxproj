@@ -6,8 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3E6279812EDDD808002541E0 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 3E6279802EDDD808002541E0 /* .gitignore */; };
+		3E6279872EDDE784002541E0 /* GooglePlacesSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3E6279862EDDE784002541E0 /* GooglePlacesSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3E62796D2EDDD32D002541E0 /* Hackathon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hackathon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E6279802EDDD808002541E0 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +29,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3E6279872EDDE784002541E0 /* GooglePlacesSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +39,7 @@
 		3E6279642EDDD32D002541E0 = {
 			isa = PBXGroup;
 			children = (
+				3E6279802EDDD808002541E0 /* .gitignore */,
 				3E62796F2EDDD32D002541E0 /* Hackathon */,
 				3E62796E2EDDD32D002541E0 /* Products */,
 			);
@@ -65,6 +73,7 @@
 			);
 			name = Hackathon;
 			packageProductDependencies = (
+				3E6279862EDDE784002541E0 /* GooglePlacesSwift */,
 			);
 			productName = Hackathon;
 			productReference = 3E62796D2EDDD32D002541E0 /* Hackathon.app */;
@@ -94,6 +103,9 @@
 			);
 			mainGroup = 3E6279642EDDD32D002541E0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3E6279852EDDE784002541E0 /* XCRemoteSwiftPackageReference "ios-places-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3E62796E2EDDD32D002541E0 /* Products */;
 			projectDirPath = "";
@@ -109,6 +121,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3E6279812EDDD808002541E0 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -332,6 +345,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3E6279852EDDE784002541E0 /* XCRemoteSwiftPackageReference "ios-places-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-places-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3E6279862EDDE784002541E0 /* GooglePlacesSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3E6279852EDDE784002541E0 /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlacesSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3E6279652EDDD32D002541E0 /* Project object */;
 }

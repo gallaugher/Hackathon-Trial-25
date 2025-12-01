@@ -12,4 +12,9 @@ struct HackathonApp: App {
             ContentView()
         }
     }
+    
+    init() {
+        // Initialize Google Places SDK when app launches
+        GooglePlacesConfig.configure()
+    }
 }
